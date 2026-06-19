@@ -1,6 +1,6 @@
 # Cursor
 
-A Snapback integration (`com.focus.ai.cursor`). Open the project in Cursor with the handoff briefing.
+A Snapback integration (`sh.snapback.ai.cursor`). Open the project in Cursor with the handoff briefing.
 
 ## Build
 
